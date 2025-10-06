@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores</title>
+</head>
+
+<body>
+    <h1>Operadores</h1>
+
+    <fieldset>
+        <legend>Tareas (30%)</legend>
+        <input type="text" id="txtTarea1" placeholder="Tarea 1" /> <br />
+        <input type="text" id="txtTarea2" placeholder="Tarea 2" /> <br />
+        <input type="text" id="txtTarea3" placeholder="Tarea 3" /> <br />
+    </fieldset>
+
+    <fieldset>
+        <legend>Examenes (70%)</legend>
+        <input type="text" id="txtExamen1" placeholder="Examen 1" /> <br />
+        <input type="text" id="txtExamen2" placeholder="Examen 2" /> <br />
+        <input type="text" id="txtExamen3" placeholder="Examen 3" /> <br />
+    </fieldset>
+
+    <button type="button">Calcular</button>
+
+    <script>
+        function calcAvg(val1, val2, val3){
+            return (val1 + val2 + val3)/ 3;
+        }
+
+        function getValue(id){
+            return document.getElementById(id);
+        }
+
+        function calcular(){
+
+            var t1,t2,t3, e1,e2, e3;
+            
+            t1 = getValue("txtTarea1");
+            t2 = getValue("txtTarea2");
+            t3 = getValue("txtTarea3");
+            e1 = getValue("txtExamen1");
+            e2 = getValue("txtExamen2");
+            e3 = getValue("txtExamen3");
+
+            var promedioT = calcAvg(t1, t2, t3);
+            var promedioE = calcAvg(e1, e2, e3);
+
+            var promedioFinal = promedioT * 0.30 + promedioE * 0.70;
+            alert(`Promedio ${promedioFinal}`);
+
+        }
+
+
+    </script>
+
+</body>
+
+</html>

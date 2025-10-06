@@ -1,0 +1,15 @@
+[
+    {
+        "id": 1,
+        "nombre": "Coca-cola",
+        "precio": 0.50,
+        "imagenUrl": "https://www.coca-cola.com/content/dam/onexp/sv/es/brands/coca-cola/ccma-es.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Margarina Girsaol",
+        "precio": 1.75,
+        "imagenUrl": "https://img.superselectos.com/36889706d5ca27658225bde733129fcd95acafb4_Mediumbw.jpg"
+    }
+
+]

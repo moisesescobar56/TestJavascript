@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condiciones</title>
+</head>
+<body onload="">
+    <h1>Condiciones</h1>
+    
+
+    <input type="text" id="txtEdad" placeholder="Edad" />
+    <button type="button" onclick="calcular()">Calcular</button>
+
+    <p id="salida"></p>
+    
+    <script>
+        function calcular(){
+            var valor = document.getElementById("txtEdad").value;
+            var edad = parseInt(valor);
+            var salida = "";
+    
+            if(edad >= 18){
+                salida = "Eres MAYOR de edad";
+            }
+            else {
+                salida = "Eres MENOR de edad"
+            }
+    
+            document.getElementById("salida").innerHTML = salida;
+        }
+
+
+    </script>
+</body>
+</html>

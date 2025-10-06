@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funciones</title>
+</head>
+<body>
+    <h1>Funciones</h1>
+
+    <input type="text" id="txtNombre" placeholder="Nombre" />
+    <button type="button" onclick="saludar()" >Ejecutar</button>
+
+    <p id="salida"></p>
+
+    <script>
+        function saludar(){
+            var nombre = document.getElementById("txtNombre").value;
+
+            var salida = `Hola ${nombre}`;
+
+            alert(salida);
+            document.getElementById("salida").innerHTML = salida;
+        }
+    </script>
+</body>
+</html>

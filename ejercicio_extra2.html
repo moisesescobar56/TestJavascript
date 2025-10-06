@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores</title>
+</head>
+<body>
+
+    <h1>Funciones y Operadores</h1>
+
+    <h2>Calcular Edad</h2>
+    <form>
+        <input type="text" id="txtNacimiento" placeholder="Año de nacimiento" /> 
+        <button type="button" onclick="CalcularEdad()">Calcular</button>
+        <button type="reset">Reset</button>
+    </form>
+    
+    <p id="salida"></p>
+    <script >
+        function CalcularEdad(){
+            var salida = "";
+            var nacimiento = document.getElementById("txtNacimiento").value;
+            var actual = new Date().getFullYear();
+            var edad = actual - parseFloat(nacimiento);
+
+            salida = "Edad: " + edad;
+
+            if(edad >= 18){
+                salida += "<br/> Eres mayor de edad";
+            }
+            
+            document.getElementById("salida").innerHTML = salida;
+        }
+    </script>
+</body>
+</html>

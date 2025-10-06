@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays y Bucles</title>
+</head>
+<body>
+    <h1>Arrays y Bucles</h1>
+    
+    <ul id="lista"></ul>
+
+    <script>
+        var salida = "";
+        var frutas = ['Manzana', 'Uva', 'Fresa'];
+        var vegetales = ['Zanahoria', 'Lechuga', 'Brocoli']
+
+        // For
+        for(var i = 0; i < frutas.length; i++){
+            salida += `<li> ${ frutas[i] } </li>`;
+        }
+
+        // ForEach
+        vegetales.forEach(e => {
+            salida += `<li> ${ e } </li>`;
+        });
+
+
+        document.getElementById("lista").innerHTML = salida;
+
+    </script>
+</body>
+</html>

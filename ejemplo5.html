@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objetos</title>
+</head>
+
+<body>
+    <h1>Objetos</h1>
+    <div id="lista"></div>
+
+    <script>
+        var productos = [];
+
+        var obj = {
+            id: 6,
+            nombre: 'Elotitos con piquete',
+            precio: 0.20,
+            imagenUrl: 'https://proximercado.com/wp-content/uploads/2020/06/748757001580.jpg'
+        };
+
+        productos = [
+            {
+                "id": 1,
+                "nombre": "Coca-cola",
+                "precio": 0.50,
+                "imagenUrl": "https://www.coca-cola.com/content/dam/onexp/sv/es/brands/coca-cola/ccma-es.jpg"
+            },
+            {
+                "id": 2,
+                "nombre": "Margarina Girsaol",
+                "precio": 1.75,
+                "imagenUrl": "https://img.superselectos.com/36889706d5ca27658225bde733129fcd95acafb4_Mediumbw.jpg"
+            }
+
+        ];
+
+        productos.push(obj);
+
+        // imprimir
+        productos.forEach(x => {
+            var datos = `<p>
+                            <b>Id:</b> ${x.id} <br/>
+                            <b>Nombre:</b> ${x.nombre} <br/>
+                            <b>Precio:</b> ${x.precio} <br/>
+                            <img src="${x.imagenUrl}" alt="${x.nombre}" height="250" />
+                        </p>`;
+            document.getElementById("lista").innerHTML += datos;
+        });
+
+    </script>
+</body>
+
+</html>

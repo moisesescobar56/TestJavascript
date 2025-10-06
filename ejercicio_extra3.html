@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objetos</title>
+</head>
+<body>
+    <h1>Objetos</h1>
+
+    <fieldset>
+        <legend>Datos personales</legend>
+        <input type="text" id="txtNombre" placeholder="Nombre" /> <br/>
+        <input type="date" id="txtFecha" placeholder="Fecha nacimiento" /> <br/>
+        <input type="number" id="txtSalario" placeholder="Salario" /> <br/>
+    </fieldset>
+    <button type="button" onclick="guardar()">Guardar</button>
+
+    <code id="salida"></code>
+
+    <script>
+
+        function getValue(id){
+            return document.getElementById(id).value;
+        }
+
+        function guardar(){
+            var persona = { nombre: '', fecha: null, salario: 0 }; 
+            persona.nombre = getValue("txtNombre");
+            persona.fecha = getValue("txtFecha");
+            persona.salario = getValue("txtSalario");
+            
+            document.getElementById("salida").innerHTML = persona;
+
+        }
+    </script>
+
+</body>
+</html>
