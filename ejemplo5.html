@@ -44,7 +44,7 @@
             var datos = `<p>
                             <b>Id:</b> ${x.id} <br/>
                             <b>Nombre:</b> ${x.nombre} <br/>
-                            <b>Precio:</b> ${x.precio} <br/>
+                            <b>Precio:</b> $ ${x.precio.toFixed(2)} <br/>
                             <img src="${x.imagenUrl}" alt="${x.nombre}" height="250" />
                         </p>`;
             document.getElementById("lista").innerHTML += datos;
